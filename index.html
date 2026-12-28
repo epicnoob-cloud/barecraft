@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>barecraft</title>
+  <link rel="icon" type="image/png" href="textures/blocks/dirt.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game"></div>
+
+  <!-- Title screen: one button. That's the whole menu. -->
+  <div id="title-screen" class="screen">
+    <h1 class="logo">BARECRAFT</h1>
+    <p class="tagline">4 blocks. 1 button. nothing else.</p>
+    <button id="btn-singleplayer" class="mc-btn">Singleplayer</button>
+    <p class="splash" id="splash"></p>
+  </div>
+
+  <!-- Pause screen (Esc). Deliberately bare. -->
+  <div id="pause-screen" class="screen hidden">
+    <h2 class="pause-title">Game Paused</h2>
+    <button id="btn-resume" class="mc-btn">Back to Game</button>
+    <button id="btn-quit" class="mc-btn">Quit to Title</button>
+  </div>
+
+  <!-- In-game HUD -->
+  <div id="hud" class="hidden">
+    <div id="crosshair">+</div>
+    <div id="debug"></div>
+    <div id="hotbar">
+      <div class="slot" data-block="1"><img src="textures/blocks/grass_side.png" alt="Grass"><span>1</span></div>
+      <div class="slot" data-block="2"><img src="textures/blocks/dirt.png" alt="Dirt"><span>2</span></div>
+      <div class="slot" data-block="3"><img src="textures/blocks/stone.png" alt="Stone"><span>3</span></div>
+      <div class="slot" data-block="4"><img src="textures/blocks/bedrock.png" alt="Bedrock"><span>4</span></div>
+    </div>
+  </div>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
